@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TryggaMatch – Samlad demo</title>
+  <meta name="description" content="Samlad demo av TryggaMatch – utförare, socialtjänst och matchning i ett flöde." />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo"></div>
+        <div>
+          <h1>TryggaMatch</h1>
+          <p>Samlad demo</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="/">Startsida</a>
+        <a href="/provider/">Utförare</a>
+        <a href="/social/">Socialtjänst</a>
+        <a href="/demo/app.html" class="primary">Demo</a>
+        <a href="/contact/">Boka demo</a>
+      </nav>
+    </header>
+
+    <section class="card" style="margin-top:20px">
+      <h2>Så fungerar TryggaMatch</h2>
+      <p class="sub">
+        Denna demo visar hela flödet – från utförarprofil till socialtjänstens matchning.
+        Allt är ett frontend-demo utan riktiga personuppgifter.
+      </p>
+    </section>
+
+    <section class="grid" style="margin-top:20px">
+      <div class="card">
+        <h3>1. Utförare</h3>
+        <p class="sub">
+          Utförare skapar sin profil via BankID, laddar upp dokument och anger kompetens.
+          Profilen är låst för allmänheten.
+        </p>
+        <a class="btn" href="/provider/">Gå till utförare</a>
+      </div>
+
+      <div class="card">
+        <h3>2. Socialtjänst</h3>
+        <p class="sub">
+          Handläggare söker, filtrerar och jämför profiler.
+          Endast relevant information visas.
+        </p>
+        <a class="btn" href="/social/">Gå till socialtjänst</a>
+      </div>
+
+      <div class="card">
+        <h3>3. Matchning</h3>
+        <p class="sub">
+          När matchning sker skapas ett ärende (i skarp version) med journal,
+          rapporter och delmål.
+        </p>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:20px">
+      <h3>Säkerhet & regelefterlevnad</h3>
+      <ul class="bullets">
+        <li>BankID (backend)</li>
+        <li>Behörighetsstyrning</li>
+        <li>Loggning av alla händelser</li>
+        <li>Låsning av journal vid avslut</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <div>© TryggaMatch</div>
+      <div>
+        <a href="/privacy/">Integritet</a> •
+        <a href="/terms/">Villkor</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
